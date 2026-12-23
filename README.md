@@ -1,8 +1,29 @@
-# VoT
+# VoT · DeepSeek historical correction
 
-## DeepSeek HIC project
+## December 22, 2026 · Test 5
 
-See [DEEPSEEK_HIC_README.md](DEEPSEEK_HIC_README.md) for environment setup, Qdrant snapshot restore, API-key configuration, preflight, and a complete one-case prediction walkthrough. The runnable source and Qdrant snapshot are in `HIC/`.
+Does one retrieved historical note improve a forecast? We compared DeepSeek Flash with and without one note, holding the forecast inputs and each baseline prediction fixed during revision.
+
+| DeepSeek on the same 84 development cases | Better | Tied | Worse | Better or tied |
+|---|---:|---:|---:|---:|
+| First transfer from the proxy | 53 (63.10%) | 7 | 24 | 60 (71.43%) |
+| Reviewed round 03 | **73 (86.90%)** | 3 | 8 | **76 (90.48%)** |
+
+The notes were revised using repeated feedback from these 84 cases. The percentages describe development results. A new time window is needed to measure generalization.
+
+**[Test 5 methods, results and reproduction guide](HIC/test5/README.md)** · [Training bank](HIC/test5/memory.py) · [Round evidence](HIC/test5/data/development.json) · [Graph experiment](HIC/test5/train.py)
+
+From the repository root, run the offline verification with Python 3.10+ and NumPy. It needs no API key or database.
+
+```sh
+python HIC/test5/check.py
+```
+
+The portable training bank contains 1,440 historical memories. Of these, 754 have availability dates and 750 have sufficient information for the graph experiment. In a separate 385-case training-period replay, refreshing temporal neighbors brought GraphSAGE close to the current-window baseline. A consistent advantage remains unproven.
+
+## Earlier workflows
+
+See the [earlier DeepSeek HIC guide](DEEPSEEK_HIC_README.md) for the 718-point Qdrant snapshot, Test 3 and the one-case API runner. The original VoT example below uses a separate 384-dimensional embedding model. Test 5 uses 1,024-dimensional BGE-M3 vectors.
 
 ## Original VoT project
 
@@ -18,7 +39,7 @@ pip install -r config/requirements.txt
 ```
 And you need to download the required language model in the `language_model` directory and set the corresponding `--llm_dim` parameter in `run_vot.py`
 
-### HIC workflow: DeepSeek generation + local BGE retrieval
+### Original one-case demo with local BGE retrieval
 
 Set `DEEPSEEK_API_KEY=...` in the local `config/api.env` file (ignored by Git).
 DeepSeek Flash generates case summaries, forecasts, and correction notes.
@@ -73,7 +94,7 @@ DeepSeek Flash chat requests (training summary, initial forecast, correction,
 test summary, and final forecast); automatic retries can increase the count and
 API usage charges. Local BGE handles retrieval separately. Output is written to
 `LLM/vot_hic_output.json`, and the knowledge base (including vectors) to
-`LLM/knowledge_base/kb_socialgoods_deepseek.json`. The repository currently has
+`LLM/knowledge_base/kb_socialgoods_deepseek.json`. This legacy example has
 only one training case and one test case; this verifies the workflow, not
 retrieval quality or forecast accuracy. A single candidate is selected by
 definition, so meaningful retrieval evaluation requires more historical cases.

@@ -1,0 +1,74 @@
+{
+  "local": [
+    "monthly",
+    "log_horizon",
+    "month_sin",
+    "month_cos",
+    "gap_periods",
+    "log_scale",
+    "relative_sd",
+    "relative_mad",
+    "mean_minus_med",
+    "latest_minus_med",
+    "recent_minus_med",
+    "half_shift",
+    "relative_slope",
+    "change_mad",
+    "acf1",
+    "lower_tail",
+    "upper_tail",
+    "crossings"
+  ],
+  "relations": [
+    "time",
+    "semantic"
+  ],
+  "edge": [
+    "present",
+    "cosine",
+    "semantic_gap",
+    "log_age_days",
+    "log_horizon_ratio",
+    "same_domain",
+    "shift_agreement",
+    "log_release_age_days"
+  ],
+  "policy": [
+    "median",
+    "mean",
+    "recent_median",
+    "last",
+    "calendar"
+  ],
+  "modes": [
+    "local",
+    "time",
+    "semantic",
+    "both",
+    "edge_stats",
+    "concat",
+    "sage_edge",
+    "utility",
+    "concat_utility",
+    "sage_utility",
+    "random_edge"
+  ],
+  "seeds": [
+    7,
+    17,
+    29,
+    43,
+    71
+  ],
+  "lr": 0.006,
+  "epochs": 65,
+  "weight_decay": 0.01,
+  "hidden": 20,
+  "windows": [
+    "2000-01-01",
+    "2005-01-01",
+    "2010-01-01",
+    "2015-01-01",
+    "2020-01-01"
+  ]
+}

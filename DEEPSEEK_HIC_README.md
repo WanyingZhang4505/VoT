@@ -1,5 +1,9 @@
 # DeepSeek HIC: setup, Qdrant library, and new-case predictions
 
+## Current branch · Test 5
+
+The [December 22 study](HIC/test5/README.md) provides a portable 1,440-row memory index, the reviewed 84-case development results and an offline GraphSAGE experiment. Start with `python HIC/test5/check.py` in the repository root. The older Test 3 replay and 718-point snapshot below use different banks. Restoring them is unnecessary for Test 5.
+
 ## DeepSeek Test 3 latest-32 historical replay
 
 This replay uses the local Qdrant collection `DeepSeek Test 3` (686 reviewed notes).

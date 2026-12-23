@@ -1,5 +1,11 @@
 # Research GNN — project status
 
+## December 22, 2026 · DeepSeek-1222
+
+[Test 5](HIC/test5/README.md) separates the 1,440 training memories from 84 development queries. Reviewed DeepSeek round 03 had 73 lower MAEs, three ties and eight higher MAEs. The [training-period graph pilot](HIC/test5/data/graph_results.json) covered 385 cases and found no clear advantage over current-window features. Run `python HIC/test5/check.py` from the repository root to verify the export offline.
+
+## Earlier project status
+
 Last updated: 2026-09-27
 Working branch: `bill`
 

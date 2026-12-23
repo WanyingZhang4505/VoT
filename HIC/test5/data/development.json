@@ -1,0 +1,168 @@
+{
+  "model": "deepseek-flash",
+  "rounds": [
+    {
+      "stage": "Luna",
+      "round": 0,
+      "improved": 52,
+      "tied": 0,
+      "worse": 32,
+      "review": "PASS",
+      "prediction_sha256": "7580ef5a7dea16a50c88c20c8205dc09c22876c33d9c32dd3ba08273b90674c4",
+      "score_sha256": "c0ffbe3ca1e777a0b83e038cc5cd478b15507384efe93365402f0fec5160dd5d",
+      "receipt_sha256": "d2fa188f3b64962f58048da1ca10217be52503d7b75353eaf0c95fbf7eb82131"
+    },
+    {
+      "stage": "Luna",
+      "round": 1,
+      "improved": 62,
+      "tied": 0,
+      "worse": 22,
+      "review": "PASS",
+      "prediction_sha256": "b694150656f674877caad8e8822605f708e747432e0129cf9b2d9911d5642cbd",
+      "score_sha256": "6c9397b7200e1688cdcfd38e760588e3637d3c6f7920e7aafb767aacc3c08082",
+      "receipt_sha256": "c730f3dc99d4d1c68a626105e6f8d74e0f876579f552d6614ec6e61461eff455"
+    },
+    {
+      "stage": "Luna",
+      "round": 2,
+      "improved": 68,
+      "tied": 0,
+      "worse": 16,
+      "review": "PASS",
+      "prediction_sha256": "6022871151e91c6f92f613e58d71aafd4e02d7afe7c6bac1bcdb16e4192f8eb3",
+      "score_sha256": "e0e88affeb76a627c7767528a421dfbfd7ddbbac129b6fc27f14c8a08b5f4b8f",
+      "receipt_sha256": "7a95d66022f22c7fc626a5165febe04b9e8c7e879446b7d90abb163cdc87a098"
+    },
+    {
+      "stage": "Luna",
+      "round": 3,
+      "improved": 74,
+      "tied": 0,
+      "worse": 10,
+      "review": "PASS",
+      "prediction_sha256": "4639c534075a37c821d4c6cb102e71742403b93689f0dfcec14ce2878f8bd3c1",
+      "score_sha256": "ddff4d29af684394fbee92df569bf9fbcfc0eb84377752255fcf5c72c1a1f9ef",
+      "receipt_sha256": "82e637ff6eaee0c6dbbbcda6f9e0cc6df40ea7b3efe2fa7d7186d43e332c7efa"
+    },
+    {
+      "stage": "Luna",
+      "round": 4,
+      "improved": 76,
+      "tied": 0,
+      "worse": 8,
+      "review": "PASS",
+      "prediction_sha256": "3522beabe91d3f312931c95696ca30fa1ccfa587535bccf1fa42e961118ea347",
+      "score_sha256": "c31d3872ac0de7b4f976896559dd83cd5bff7a3950b286d0bb0d51ec64d2bc06",
+      "receipt_sha256": "2ae64acd3e6e12309ae119d2c554dde68eaf39869af04d96db93290e52e02353"
+    },
+    {
+      "stage": "DeepSeek",
+      "round": 0,
+      "improved": 53,
+      "tied": 7,
+      "worse": 24,
+      "review": "PASS",
+      "prediction_sha256": "648c12e97e7f9b8d68faa3c0e85fd0952685722ee07403b3aa4cf21153b0ea96",
+      "score_sha256": "f5ee9d80e8addc835c1e0caea8d4a02f24c68f3acb568f12b3ac9d44dcd73a2b",
+      "receipt_sha256": "474f3458c5514d924bea81e29e8d29fa3459f44ad3ece5173bbde6273788b201"
+    },
+    {
+      "stage": "DeepSeek",
+      "round": 1,
+      "improved": 62,
+      "tied": 7,
+      "worse": 15,
+      "review": "PASS",
+      "prediction_sha256": "58764d52fa042ad32f450a0fa70752357f70a51d0ca14c2f062a3c6c7628caf4",
+      "score_sha256": "23a2e59500836d48175132047bd4fbc7a26b90fa57185933243fb7fcdac51835",
+      "receipt_sha256": "c871f5622baf33a858b444ace9d76ee92c5a2f3bf901559bc0ea91cbf7bf00a8"
+    },
+    {
+      "stage": "DeepSeek",
+      "round": 2,
+      "improved": 70,
+      "tied": 3,
+      "worse": 11,
+      "review": "PASS",
+      "prediction_sha256": "1614f4c2c5796f5419642dc195d13848edcf5cd211202d19264504bbd23890a3",
+      "score_sha256": "ab37b9e06ecfcdd21443c51d851fe9712fad3b7c29589893741101c7fcc5d2d6",
+      "receipt_sha256": "76f13ee6f8c806f0cc5c5e05084ec11a3baad834fd4f1ef4c5e713a84142e6ea"
+    },
+    {
+      "stage": "DeepSeek",
+      "round": 3,
+      "improved": 73,
+      "tied": 3,
+      "worse": 8,
+      "review": "PASS",
+      "prediction_sha256": "737a69826768e02a7a23cfccf70581efd3b2c629c8ab805c7de175d5a735d037",
+      "score_sha256": "a81aaf39686e347d9bfdcddc3db610adb8cb75c6ed966f31dc05a3ccabc4857d",
+      "receipt_sha256": "ac6e1c2f84928c63353cba0aa69342649bbeb7c71403ecb9428dd18a749f1226"
+    }
+  ],
+  "final_dataset": {
+    "Environment": {
+      "improved": 53,
+      "improved_rate": 0.8833333333333333,
+      "mean_mae_A": 41.248524305555556,
+      "mean_mae_B": 21.064273313492063,
+      "median_gain": 7.657738095238095,
+      "n": 60,
+      "not_worse": 56,
+      "not_worse_rate": 0.9333333333333333,
+      "tied": 3,
+      "worse": 4
+    },
+    "Traffic": {
+      "improved": 20,
+      "improved_rate": 0.8333333333333334,
+      "mean_mae_A": 31265.869444444445,
+      "mean_mae_B": 23784.355555555554,
+      "median_gain": 3405.208333333333,
+      "n": 24,
+      "not_worse": 20,
+      "not_worse_rate": 0.8333333333333334,
+      "tied": 0,
+      "worse": 4
+    }
+  },
+  "exposure": {
+    "additional_overlap11": {
+      "improved": 8,
+      "improved_rate": 0.7272727272727273,
+      "n": 11,
+      "not_worse": 8,
+      "not_worse_rate": 0.7272727272727273,
+      "tied": 0,
+      "worse": 3
+    },
+    "former41": {
+      "improved": 35,
+      "improved_rate": 0.8536585365853658,
+      "n": 41,
+      "not_worse": 36,
+      "not_worse_rate": 0.8780487804878049,
+      "tied": 1,
+      "worse": 5
+    },
+    "not_found32": {
+      "improved": 30,
+      "improved_rate": 0.9375,
+      "n": 32,
+      "not_worse": 32,
+      "not_worse_rate": 1.0,
+      "tied": 2,
+      "worse": 0
+    }
+  },
+  "source_points": 34,
+  "multi_version_sources": 18,
+  "versions": 64,
+  "source_pool": [
+    748,
+    754
+  ],
+  "cross_horizon": 38,
+  "cross_dataset": 0
+}

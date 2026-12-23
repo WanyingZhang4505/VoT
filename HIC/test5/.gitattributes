@@ -1,0 +1,6 @@
+# Keep the byte-level checks stable under Windows autocrlf.
+data/*.csv text eol=lf
+data/*.json text eol=lf
+data/*.jsonl text eol=lf
+data/*.npy binary
+data/*.npz binary
